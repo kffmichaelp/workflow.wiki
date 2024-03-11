@@ -1,2 +1,2 @@
 [FAQ](Faqs)
-[Embeddable Maps](Embeddable Maps)
+[Embeddable Maps](Embeddable_Maps)
